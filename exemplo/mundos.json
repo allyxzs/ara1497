@@ -1,0 +1,7 @@
+{
+  "worlds": [
+    { "name": "Europa", "host": "Jupiter", "iceKm": 20, "oceanKm": 100, "salinityGkg": 30, "tidalHeatMwM2": 50, "plume": true, "distanceAU": 5.2, "organics": 0.7, "redox": 0.8 },
+    { "name": "Enceladus", "host": "Saturn", "iceKm": 5, "oceanKm": 40, "salinityGkg": 20, "tidalHeatMwM2": 80, "plume": true, "distanceAU": 9.5, "organics": 0.85, "redox": 0.9 },
+    { "name": "Hypothetical Exomoon", "host": "Kepler-1625b", "iceKm": 15, "oceanKm": 70, "salinityGkg": 35, "tidalHeatMwM2": 60, "plume": false, "distanceAU": 8000, "organics": 0.5, "redox": 0.5 }
+  ]
+}
